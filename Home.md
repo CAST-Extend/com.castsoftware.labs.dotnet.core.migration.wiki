@@ -130,9 +130,13 @@ Analyze your delivered application source code in the CAST Management Studio/AIP
 Once the Extension has been used in the CAST AIP analysis/snapshot process, this sections describes the typical outputs, results that can be expected, depending on the extension type. It present, the typical outputs, objects and links in case of extension of technology coverage that can be displayed in CAST Enlighten
 
 1. Read the ApplicationExtensions log
+
 saved dotnetcorePlatform property on
+
 saved dotnetcorePlatform31 property on
+
 saved property dotnetstandardPlatformExtn on
+
 
 
 <a name="expect"></a>
