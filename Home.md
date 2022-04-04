@@ -177,3 +177,5 @@ None
 ## Version 1.0.1 Release Notes
 * Updated app deploy folder logic
 
+## Version 1.0.2 Release Notes
+* Updated app deploy folder logic
