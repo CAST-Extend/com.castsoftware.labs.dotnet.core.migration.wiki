@@ -84,7 +84,8 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 <a name="configuration"></a>
 # Configuration instructions
 
-Add dependencies between Microsoft Foxpro AU and SQL AU. This is mandatory.
+1. Install .net core runtime 3.1
+https://dotnet.microsoft.com/en-us/download/dotnet/3.1
 
 <a name="operation"></a>
 # Operation instructions
