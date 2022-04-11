@@ -183,3 +183,6 @@ None
 
 ## Version 1.0.3 Release Notes
 * Updated app deploy folder logic
+
+## Version 1.0.4 Release Notes
+* Updated dotnet command
