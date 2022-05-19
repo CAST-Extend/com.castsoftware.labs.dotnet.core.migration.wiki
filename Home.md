@@ -186,3 +186,6 @@ None
 
 ## Version 1.0.4 Release Notes
 * Updated dotnet command
+
+## Version 1.0.5 Release Notes
+* APIPORT tool analyzes only DLL files. 
