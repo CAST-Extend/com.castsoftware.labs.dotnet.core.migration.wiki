@@ -189,3 +189,6 @@ None
 
 ## Version 1.0.5 Release Notes
 * APIPORT tool analyzes only DLL files. 
+
+## Version 1.0.6 Release Notes
+* fixed a random issue. 
